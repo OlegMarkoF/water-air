@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exhibits — Arctic | Water &amp; Air Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main-deck.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Water &amp; Air Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <!-- ================= EN ================= -->
+    <article class="lang-content active" data-lang="en">
+      
+      <dl class="exhibit-list">
+        <div class="exhibit">
+          <h2>Research Expedition Vessel<br>
+          Ice-Resistant Self-Propelled Platform <i>“North Pole”</i></h2>
+          <dd>
+            <p class="exhibit-meta">Ship model. Scale 1:100</p>
+            <p class="exhibit-meta">Severodvinsk, Russia, 2023</p>
+            <p class="exhibit-materials">Fiberglass, plastic, metal, adhesive, paint</p>
+          </dd>
+        </div>
+
+        <div class="exhibit">
+          <h2>Drifting Ice Station “North Pole-2015”</h2>
+          <dd>
+            <p class="exhibit-meta">Scale model. Scale 1:200</p>
+            <p class="exhibit-meta">Moscow, Russia, 2025</p>
+            <p class="exhibit-materials">Plastic, adhesive, paint, 3D printing, handmade</p>
+          </dd>
+        </div>
+
+        <div class="exhibit">
+          <h2>Motor-Sail Schooner “Fram”</h2>
+          <dd>
+            <p class="exhibit-meta">Ship model. Scale 1:100</p>
+            <p class="exhibit-meta">V. P. Ovcharov</p>
+            <p class="exhibit-meta">Sevastopol, Russia, 2024</p>
+            <p class="exhibit-materials">Wood, metal, percale, thread, paint, handmade</p>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="exhibits-link"><a href="07-arctic.html">Explore</a></p>
+    </article>
+
+    <!-- ================= ZH ================= -->
+    <article class="lang-content" data-lang="zh">
+      <dl class="exhibit-list">
+        <div class="exhibit">
+          <h2>科学考察船<br>
+          <i>“北极”</i>号耐冰自行式平台</h2>
+          <dd>
+            <p class="exhibit-meta">船模。比例 1:100</p>
+            <p class="exhibit-meta">北德文斯克，俄罗斯，2023年</p>
+            <p class="exhibit-materials">玻璃纤维布、塑料、金属、胶水、涂料</p>
+          </dd>
+        </div>
+
+        <div class="exhibit">
+          <h2>“北极-2015”漂流站</h2>
+          <dd>
+            <p class="exhibit-meta">模型。比例：1:200</p>
+            <p class="exhibit-meta">莫斯科，俄罗斯，2025年</p>
+            <p class="exhibit-materials">塑料、胶水、涂料、3D打印、手工制作</p>
+          </dd>
+        </div>
+
+        <div class="exhibit">
+          <h2>“前进”号风帆机动纵帆船</h2>
+          <dd>
+            <p class="exhibit-meta">船模。比例：1:100</p>
+            <p class="exhibit-meta">奥夫恰罗夫</p>
+            <p class="exhibit-meta">塞瓦斯托波尔，俄罗斯，2024年</p>
+            <p class="exhibit-materials">木材、金属、细棉布、纱线、涂料、手工制作</p>
+          </dd>
+        </div>
+
+      </dl>
+
+      <p class="exhibits-link"><a href="07-arctic.html">探索</a></p>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · 
+      <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c =>
+          c.classList.toggle('active', c.dataset.lang === lang)
+        );
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>
