@@ -160,6 +160,15 @@ h3 {
   color: #fff;
 }
 
+.section-title {
+  margin: 0.9rem 0 0;
+  text-transform: uppercase;
+}
+
+.subsection-title {
+  margin: 0;
+}
+
 p {
   margin-bottom: 1rem;
   color: var(--text);

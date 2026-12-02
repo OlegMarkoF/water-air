@@ -53,3 +53,14 @@
 | [24-water-stone.html](https://olegmarkof.github.io/water-air/24-water-stone.html) | Витрина «Вода и камень» |
 | [25-law-of-sea.html](https://olegmarkof.github.io/water-air/25-law-of-sea.html) | Морское право |
 
+### Этикетаж
+| Ссылка | Содержание |
+|------|------------|
+| [07-arctic-labeling.html](https://olegmarkof.github.io/water-air/07-arctic-labeling.html) | Северный Ледовитый океан |
+| [08-southern-labeling.html](https://olegmarkof.github.io/water-air/208-southern-labeling.html) | Южный океан и Белый материк |
+| [24-water-stone-labeling.html](https://olegmarkof.github.io/water-air/24-water-stone-labeling.html) | Витрина «Вода и камень» |
+| [26-atmosphere-instruments.html](https://olegmarkof.github.io/water-air/26-atmosphere-instruments.html) | Инструменты и измерения |
+| [27-ships-and-technology.html](https://olegmarkof.github.io/water-air/27-ships-and-technology.html) | Корабли и технологии |
+| [28-flight-and-technology.html](https://olegmarkof.github.io/water-air/28-flight-and-technology.html) | Полёт и технологии |
+
+
