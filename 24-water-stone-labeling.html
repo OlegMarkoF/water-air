@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water &amp; Air Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <a href="01-main-deck.html" class="logo">
+        <div class="logo-mark">W</div>
+        <div class="logo-text">Water &amp; Air Lab<span>Museum of the World Ocean</span></div>
+      </a>
+      <div class="lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </header>
+
+    <!-- ================= EN ================= -->
+    <article class="lang-content active" data-lang="en">
+      
+      <dl class="exhibit-list">
+        <div class="exhibit">
+          <h2></h2>
+          <dd>
+            <p class="exhibit-meta"></p>
+            <p class="exhibit-meta"></p>
+            <p class="exhibit-materials"></p>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="exhibits-link"><a href="07-arctic.html">Explore</a></p>
+    </article>
+
+    <!-- ================= ZH ================= -->
+    <article class="lang-content" data-lang="zh">
+      <dl class="exhibit-list">
+        <div class="exhibit">
+          <h2></h2>
+          <dd>
+            <p class="exhibit-meta"></p>
+            <p class="exhibit-meta"></p>
+            <p class="exhibit-materials"></p>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="exhibits-link"><a href="07-arctic.html">探索</a></p>
+    </article>
+
+    <footer class="site-footer">Museum of the World Ocean · 
+      <a href="https://www.world-ocean.ru" target="_blank" rel="noopener">world-ocean.ru</a>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.querySelectorAll('.lang-content').forEach(c =>
+          c.classList.toggle('active', c.dataset.lang === lang)
+        );
+        document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+      });
+    });
+  </script>
+</body>
+</html>
